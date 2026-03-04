@@ -358,11 +358,3 @@ PYTHONPATH=.
 
 - Team17 — Amazon Industry Program @ American University of Beirut
 
----
-
-## 📝 Notes for AWS Reviewers
-
-- SMS messages are **transactional only** (safety alerts, verification codes, critical notifications).  
-- Users **opt-in** during signup; they may **opt-out** in-app or via **STOP** replies where supported.  
-- We comply with **AWS AUP** and regional telecom rules.  
-- Initial geography: Lebanon + EU; global-ready.
